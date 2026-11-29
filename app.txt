@@ -1,1 +1,2 @@
 Application: ScholarHat Code Review Lab
+Feature: Improved ScholarHat application message
